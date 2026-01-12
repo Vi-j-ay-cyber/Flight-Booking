@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SkyWay Flights | Online Booking</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+  <h1>SkyWay Flights</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="support.html">Support</a>
+    <a href="track.html">Track Time</a>
+    <a href="feedback.html">Feedback</a>
+  </nav>
+</header>
+
+<div class="container">
+  <h2>Book Domestic & International Flights</h2>
+  <p>
+    SkyWay Flights offers secure, fast, and reliable flight booking
+    with customer-focused services and transparent policies.
+  </p>
+
+  <form action="#" method="post">
+    
+    <label for="fullname">Full Name</label>
+    <input type="text" id="fullname" name="fullname" required>
+
+    <label for="mobile">Mobile Number</label>
+    <input type="tel" id="mobile" name="mobile"
+           pattern="[0-9]{10}" placeholder="10-digit number" required>
+
+    <label for="email">Email Address</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="from">From</label>
+    <input type="text" id="from" name="from" placeholder="Departure City" required>
+
+    <label for="to">To</label>
+    <input type="text" id="to" name="to" placeholder="Destination City" required>
+
+    <label for="date">Journey Date</label>
+    <input type="date" id="date" name="journey_date" required>
+
+    <label for="passengers">Passengers</label>
+    <select id="passengers" name="passengers" required>
+      <option value="">Select</option>
+      <option value="1">1</option>
+      <option value="2">2</option>
+      <option value="3">3</option>
+      <option value="4">4</option>
+    </select>
+
+    <button type="submit">Search Flights</button>
+
+  </form>
+</div>
+
+<footer>
+  © 2026 SkyWay Flights. All Rights Reserved.
+</footer>
+</body>
+</html>
